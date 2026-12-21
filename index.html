@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devine le nombre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="carte">
+        <h1>Devine le nombre</h1>
+    
+        <label for="niveau">Niveau</label>
+        <select id="niveau">
+            <option value="facile">Facile (1 à 50, 10 essais)</option>
+            <option value="moyen" selected>Moyen (1 à 100, 7 essais)</option>
+            <option value="difficile">Difficile (1 à 500, 9 essais)</option>
+        </select>
+    
+        <p>J'ai choisi un nombre entre 1 et <strong id="max">100</strong>.<br>
+           Il vous reste <strong id="restants">7</strong> essais.</p>
+    
+        <input type="number" id="proposition" min="1" max="100" placeholder="Votre nombre">
+        <button id="valider">Valider</button>
+        <button id="rejouer" class="secondaire" hidden>Rejouer</button>
+    
+        <p id="message" class="message"></p>
+        <p>Essais : <span id="essais">0</span> | Temps : <span id="temps">0</span> s</p>
+        <p>Meilleur score : <span id="record">-</span></p>
+    
+        <h2>Historique</h2>
+        <ul id="historique"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
